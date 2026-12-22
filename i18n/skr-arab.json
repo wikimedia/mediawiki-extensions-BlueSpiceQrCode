@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"bs-qr-code-tag-qrcode-title": "کیوآر کوڈ",
@@ -12,5 +13,25 @@
 	"bs-qr-code-droplet-name": "کیوآر کوڈ",
 	"bs-qr-code-tag-attr-size-option-small": "چھوٹا",
 	"bs-qr-code-tag-attr-size-option-medium": "درمیانہ",
-	"bs-qr-code-tag-attr-size-option-large": "وݙا"
+	"bs-qr-code-tag-attr-size-option-large": "وݙا",
+	"bs-qr-code-extension-description": "ٹول بار وچ موجودہ صفحے دے لنک نال QR کوڈ ݙکھیندی ہے۔",
+	"bs-qr-code-action-qr-code-title": "QR کوڈ نال ڈائیلاگ کھولو",
+	"bs-qr-code-action-qr-code-text": "QR کوڈ",
+	"bs-qr-code-action-qr-code-dialog-title": "QR کوڈ",
+	"bs-qr-code-action-qr-code-dialog-alt": "$1 کیتے QR کوڈ",
+	"bs-qr-code-api-no-page": "پیرامیٹر 'page' خالی ہے",
+	"apihelp-bs-qr-code-summary": "صفحے کیتے QR کوڈ base64 ڈیٹا URI وانگوں گھنو",
+	"apihelp-bs-qr-code-param-revid": "مستقل لنک بݨاوݨ کیتے صفحے دی سودھ ID",
+	"apihelp-bs-qr-code-param-page": "base64 ڈیٹا URI بݨاوݨ کیتے صفحے دا ناں",
+	"apihelp-bs-qr-code-param-size": "QR کوڈ دا سائز",
+	"apihelp-bs-qr-code-example-bs-qr-code": "طے شدہ API کال",
+	"apihelp-bs-qr-code-example-bs-qr-code-with-param-revid": "خاص revid کیتے API کال",
+	"apihelp-bs-qr-code-example-bs-qr-code-with-param-size": "مرضی دے سائز نال API کال",
+	"bs-qr-code-alt-text": "$1 کیتے QR کوڈ",
+	"bs-qr-code-tag-qrcode-desc": "وکی صفحے وچ لنک تھیا QR کوڈ پائیندی ہے",
+	"bs-qr-code-tag-attr-page-help": "QR کوڈ لنک وچ شامل کرݨ آلا صفحے دا ناں۔ موجودہ صفحے دا ناں ورتݨ کیتے ایہ خانہ خالی چھوڑو",
+	"bs-qr-code-tag-attr-query-help": "QR کوڈ URL وچ رلائے ونڄݨ آلے اضافی پیرامیٹر۔ ایندے وچ \"action=edit\" یا \"oldid=1\" وانگوں پیرامیٹر شامل ہِن",
+	"bs-qr-code-tag-attr-desc-help": "QR کوڈ نال جڑی وضاحت۔ صرف QR کوڈ ݙکھاوݨ کیتے ایہ خانہ خالی چھوڑو",
+	"bs-qr-code-tag-attr-size-help": "شامل QR کوڈ دا سائز بدلو",
+	"bs-qr-code-droplet-desc": "وکی صفحے وچ QR کوڈ پائیندی ہے"
 }
